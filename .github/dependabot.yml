@@ -1,0 +1,30 @@
+version: 2
+updates:
+  # 1. Node / TypeScript & Wrangler dependencies (package.json)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      wrangler-and-cloudflare:
+        patterns:
+          - "wrangler"
+          - "@cloudflare/*"
+      dev-dependencies:
+        dependency-type: "development"
+
+  # 2. GitHub Actions workflows (.github/workflows)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+
+  # 3. Docker base images (Dockerfile / docker-compose.yml)
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"

@@ -1,0 +1,11 @@
+{
+  "yaml.schemas": {
+    "https://json.schemastore.org/github-workflow.json": [
+      ".github/workflows/tests.yml",
+      ".github/workflows/eslint.yml",
+      ".github/workflows/dependerbot-meta.yml",
+      ".github/workflows/d.yml",
+      ".github/workflows/build.yml"
+    ]
+  }
+}
